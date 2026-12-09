@@ -38,7 +38,7 @@ from typing import Any
 
 from docx import Document
 from docxcompose.composer import Composer
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 __all__ = [
     "DocgenError",

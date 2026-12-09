@@ -12,7 +12,7 @@ keywords = [
     "mail-merge",
     "template",
     "document-generation",
-    "docxtpl",
+    "docform",
     "jinja2",
 ]
 license = { file = "LICENSE" }
@@ -31,7 +31,7 @@ classifiers = [
 requires-python = ">=3.14"
 dependencies = [
     "vgi-python>=0.55.2,<0.56",
-    "docxtpl>=0.16",
+    "docform>=1.1.0",
     "docxcompose>=1.4",
     "python-docx>=1.1",
     "pyarrow",
