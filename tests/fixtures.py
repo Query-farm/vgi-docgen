@@ -11,7 +11,7 @@ from __future__ import annotations
 import io
 
 from docx import Document
-from docxtpl import DocxTemplate  # noqa: F401 -- imported so deps are exercised
+from docform import DocxTemplate  # noqa: F401 -- imported so deps are exercised
 
 # Known render values the tests assert on.
 KNOWN_CUSTOMER = "Ada Lovelace"
